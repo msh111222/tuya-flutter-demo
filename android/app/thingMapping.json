@@ -1,0 +1,17 @@
+{
+    "importMap": {
+      "com.tuya.smart.home": "com.example.tuya_demo"
+    },
+    "commonMap": {
+      "TUYA_SMART_APPKEY": "2czeoQ4zJC5EI2SZ",
+      "TUYA_SMART_SECRET": "3d2c25ddb3f809178838c5b285ec4057"
+    },
+    "dependencies": [
+      {
+        "version": "4.3.0",
+        "deps": {
+          "com.tuya.smart:tuyasmart-home-sdk": "com.tuya.smart:tuyasmart-home-sdk"
+        }
+      }
+    ]
+  }
